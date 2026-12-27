@@ -2,7 +2,7 @@
 
 A lightweight NLP web application built with Python and Streamlit that compares a candidate's PDF resume against a job description to compute a TF-IDF cosine similarity score and highlight matched or missing technical skills.
 
-**Live Demo:** [Try AI Resume Matcher](https://ai-resume-matcher-npknhf8oxcvynhbticn6cd.streamlit.app/)
+**Live Demo:** [Try AI Resume Matcher](https://ai-resume-matcher-2bedwnvhgkcez3edqnuger.streamlit.app/)
 
 ## Key Features
 - Extracts text directly from uploaded PDF resumes using `PyPDF`.
